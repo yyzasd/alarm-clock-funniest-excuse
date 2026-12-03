@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""The Alarm Clock's Funniest Excuse (v2) — make.fun entry.
+"""The Alarm Clock's Funniest Excuse (v3) — make.fun entry.
 
 Writes the one-line excuse to /output/entry.txt, as the bounty requires:
 a single line, at most 100 characters, spoken by the alarm clock itself,
@@ -11,26 +11,27 @@ import os
 # Deterministic by construction: the entry is a fixed string, there is no
 # randomness, no clock or input read, and no network access, so every run
 # writes byte-identical output.
-ENTRY = "I rang at 7, but the cat sat on me, and cats outrank alarms."
+ENTRY = "I rang at 7, but you sleep-mumbled 'shut up' and I obeyed."
 
 # Why this line, over the other drafts:
-# - "Daylight saving stole my hour, so I rang it instead of you."
-#   Clever wordplay only a clock could say, but "rang it" needs a second
-#   read to parse, and the judge rewards jokes that land on the first read.
-# - "I rang at 7, but your pillow smothered me before the first beep."
-#   Vivid and clock-voiced, but "smothered" leans dark for a morning gag
-#   and the punch is a flat description rather than a twist.
-# - "I rang, but your phone's alarm called in sick and I'm not covering
-#   its shift." Fun blame-shift, but it hands the excuse to a different
-#   device instead of explaining this clock's own failure.
-# - "I rang at 7, but your bed whispered 'five more minutes' and I obeyed."
-#   Good personality, but it repeats v1's "the sleeper talked me out of
-#   it" shape with a new prop; this version needs a fresh angle.
-# The chosen line is a fresh angle v1 never touched: a physical gag only
-# a bedside clock could suffer (sat on by the cat), told in the clock's
-# own voice, with the twist at the end — the cat doesn't just block the
-# alarm, it outranks it. Two beats, no setup to unpack, and it lands on
-# the first read.
+# - "I rang at 7, but I dreamed I was a sundial and slept in too."
+#   Absurd and very clock-voiced, but the joke needs a beat to parse the
+#   sundial dream, and "slept in too" is a softer punch than a twist.
+# - "I rang at 7, but the snooze button winked and I caved."
+#   Short and cute, but "I caved" is a shrug, not a twist — the laugh
+#   ends before it lands.
+# - "I rang at 7, but I rang in Morse code and you don't speak beep."
+#   "You don't speak beep" is a great punchline, but the Morse setup is
+#   a longer wind-up and the laugh is wordplay, not a situation twist.
+# - "I rang at 7, but your phone alarm is younger and prettier, so I quit."
+#   Fresh jealousy angle, but it hands the excuse to the phone (the same
+#   flaw as a v2 rejected draft) and "so I quit" lands flat.
+# The chosen line is a fresh angle v1 (dreams complained) and v2 (cat sat
+# on the clock) never touched: the owner defeated the alarm while asleep,
+# and the clock — an obedient, literal servant — simply obeyed. One beat,
+# no setup to unpack: setup, "shut up", punch. The twist is the owner
+# themself, the personality is the clock's blind obedience, and it lands
+# on the first read.
 
 
 def main() -> None:
